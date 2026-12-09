@@ -1,0 +1,16 @@
+/* 選單與按鈕一起換行，獨占一行時維持靠右，最寬為導覽列的可用寬度。 */
+.nav-end {
+    display: flex;
+    align-items: center;
+    gap: var(--gap);
+    max-width: 100%;
+    margin-inline-start: auto;
+}
+
+/* 讓按鈕的可點範圍撐滿整排並保留寬度，圖示維持垂直置中。 */
+.nav-end > .theme-toggle {
+    display: inline-flex;
+    align-self: stretch;
+    align-items: center;
+    flex-shrink: 0;
+}
