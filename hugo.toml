@@ -40,7 +40,7 @@ capitalizeListTitles = false
     enabled = true
     title = 'Jimmy Lai'
     # \\\n 會產生 Markdown 硬換行，讓接案文字在副標下方另起一行。
-    subtitle = "資深後端工程師｜電商金流・收單・交易平台｜Java / Spring Boot｜AI 輔助開發\\\n提供團隊接案服務，歡迎來信洽詢"
+    subtitle = "Senior Backend Engineer | E-commerce Payments · Acquiring · Trading Platforms | Java / Spring Boot | AI-Assisted Development\\\n提供團隊接案服務，歡迎來信洽詢"
     imageUrl = 'images/avatar.jpg'
     imageTitle = 'Jimmy Lai'
     imageWidth = 150
