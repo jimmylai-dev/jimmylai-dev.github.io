@@ -3,7 +3,6 @@ title: "關於我"
 url: "/about/"
 ShowToc: false
 ShowReadingTime: false
-ShowBreadCrumbs: false
 ShowPostNavLinks: false
 ---
 
