@@ -1,0 +1,72 @@
+baseURL = 'https://jimmylai-dev.github.io/'
+locale = 'zh-tw'
+defaultContentLanguage = 'zh-tw'
+title = 'Jimmy Lai'
+theme = 'PaperMod'
+hasCJKLanguage = true
+enableRobotsTXT = true
+
+[caches.images]
+  dir = ':cacheDir/images'
+
+[pagination]
+  pagerSize = 10
+
+[outputs]
+  home = ['HTML', 'RSS', 'JSON']
+
+[params]
+  env = 'production'
+  author = 'Jimmy Lai'
+  description = '資深後端工程師，寫電商金流、收單、Java 和 AI 輔助開發。'
+  defaultTheme = 'auto'
+  ShowReadingTime = true
+  ShowToc = true
+  ShowBreadCrumbs = true
+  ShowPostNavLinks = true
+  ShowCodeCopyButtons = true
+  ShowShareButtons = false
+
+  [params.profileMode]
+    enabled = true
+    title = 'Jimmy Lai'
+    subtitle = '資深後端工程師｜電商金流・收單・交易平台｜Java / Spring Boot｜AI 輔助開發'
+
+    [[params.profileMode.buttons]]
+      name = '文章'
+      url = '/posts/'
+
+    [[params.profileMode.buttons]]
+      name = '關於我'
+      url = '/about/'
+
+  [[params.socialIcons]]
+    name = 'github'
+    url = 'https://github.com/jimmylai-dev'
+
+  [[params.socialIcons]]
+    name = 'linkedin'
+    url = 'https://www.linkedin.com/in/jimmy-lai-a65143138/'
+
+  [params.fuseOpts]
+    keys = ['title', 'summary', 'content']
+
+[[menu.main]]
+  name = '文章'
+  url = '/posts/'
+  weight = 10
+
+[[menu.main]]
+  name = '標籤'
+  url = '/tags/'
+  weight = 20
+
+[[menu.main]]
+  name = '搜尋'
+  url = '/search/'
+  weight = 30
+
+[[menu.main]]
+  name = '關於我'
+  url = '/about/'
+  weight = 40
