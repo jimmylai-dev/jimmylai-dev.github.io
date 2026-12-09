@@ -1,0 +1,33 @@
+{{- /*
+  內嵌 /embed/work-review/ 圖表的一部分。
+  用法：{{< work-review-chart show="kpis,by-year" title="每年處理過的單" >}}
+  show 是圖表頁裡要顯示的區塊 id（kpis、by-year、domains、skills、radar、types、sources、foot），省略就顯示全部。
+*/ -}}
+{{- $show := .Get "show" -}}
+{{- $src := "/embed/work-review/" -}}
+{{- with $show }}{{ $src = printf "%s?show=%s" $src . }}{{ end -}}
+<iframe class="work-review-chart" src="{{ $src }}" scrolling="no" title="{{ .Get "title" | default "2024–2026 工作回顧圖表" }}" loading="lazy"
+        style="width:100%;height:480px;border:0;display:block;margin:1.5em 0;"></iframe>
+{{- if not (.Page.Store.Get "workReviewChartScript") }}
+{{- .Page.Store.Set "workReviewChartScript" true }}
+<script>
+(() => {
+  const frames = () => document.querySelectorAll('iframe.work-review-chart');
+  const fit = (f) => {
+    try { f.style.height = Math.ceil(f.contentDocument.querySelector('.wrap').getBoundingClientRect().height) + 'px'; } catch (e) {}
+  };
+  document.addEventListener('DOMContentLoaded', () => frames().forEach((f) => {
+    const watch = () => {
+      fit(f);
+      try { new ResizeObserver(() => fit(f)).observe(f.contentDocument.body); } catch (e) {}
+    };
+    f.addEventListener('load', watch);
+    // 圖表比 DOMContentLoaded 先載完時（例如從快取），直接量一次
+    if (f.contentDocument?.querySelector('.wrap')) watch();
+  }));
+  // 切換深淺色時重新載入圖表，讓它跟著外層的配色
+  new MutationObserver(() => frames().forEach((f) => f.contentWindow?.location.reload()))
+    .observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+})();
+</script>
+{{- end }}
