@@ -6,6 +6,7 @@ tags:
   - ai-agent
   - claude-code
   - codex
+  - antigravity
   - tmux
 ---
 
