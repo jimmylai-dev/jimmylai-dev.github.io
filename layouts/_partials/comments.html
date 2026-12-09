@@ -1,0 +1,52 @@
+<div class="giscus"></div>
+<script>
+    (() => {
+        const html = document.documentElement;
+        const container = document.currentScript.previousElementSibling;
+        const origin = 'https://giscus.app';
+        const client = document.createElement('script');
+        client.src = 'https://giscus.app/client.js';
+        client.crossOrigin = 'anonymous';
+        client.async = true;
+        Object.assign(client.dataset, {
+            repo: 'jimmylai-dev/jimmylai-dev.github.io',
+            repoId: 'R_kgDOWMeNZA',
+            category: 'Announcements',
+            categoryId: 'DIC_kwDOWMeNZM4DNCS8',
+            mapping: 'pathname',
+            strict: '0',
+            reactionsEnabled: '1',
+            emitMetadata: '0',
+            inputPosition: 'bottom',
+            lang: 'zh-TW',
+            loading: 'lazy',
+            theme: html.dataset.theme,
+        });
+
+        let readyFrame;
+        function syncTheme() {
+            const theme = html.dataset.theme;
+            client.dataset.theme = theme;
+            readyFrame?.postMessage({ giscus: { setConfig: { theme } } }, origin);
+        }
+
+        window.addEventListener('message', (event) => {
+            if (event.origin !== origin) return;
+            const frame = container.querySelector('iframe.giscus-frame')?.contentWindow;
+            if (!frame || event.source !== frame) return;
+            if (event.data?.giscus?.signOut) readyFrame = undefined;
+
+            // The first resize message arrives after the lazy widget initializes.
+            if (!readyFrame && typeof event.data?.giscus?.resizeHeight === 'number') {
+                readyFrame = frame;
+                syncTheme();
+            }
+        });
+
+        new MutationObserver(syncTheme).observe(html, {
+            attributes: true,
+            attributeFilter: ['data-theme'],
+        });
+        container.after(client);
+    })();
+</script>

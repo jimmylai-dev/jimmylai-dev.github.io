@@ -16,6 +16,13 @@ capitalizeListTitles = false
 [outputs]
   home = ['HTML', 'RSS', 'JSON']
 
+[[cascade]]
+  [cascade.params]
+    comments = true
+  [cascade.target]
+    path = '/posts/**'
+    kind = 'page'
+
 [params]
   env = 'production'
   author = 'Jimmy Lai'
