@@ -56,7 +56,7 @@ capitalizeListTitles = false
 
     [[params.profileMode.buttons]]
       name = '合作洽詢'
-      url = 'https://www.linkedin.com/in/jimmy-lai-a65143138/'
+      url = 'mailto:zxcvb17295@gmail.com'
 
   [[params.socialIcons]]
     name = 'github'
