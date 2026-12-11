@@ -17,7 +17,7 @@ ShowPostNavLinks: false
 這裡放的是比 LinkedIn 貼文完整的技術文章。
 
 - GitHub：[jimmylai-dev](https://github.com/jimmylai-dev)
-- LinkedIn：[Jimmy Lai](https://www.linkedin.com/in/jimmy-lai-a65143138/)
+- LinkedIn：[Jimmy Lai](https://www.linkedin.com/in/jimmylai-dev/)
 
 ---
 

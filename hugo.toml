@@ -64,7 +64,7 @@ capitalizeListTitles = false
 
   [[params.socialIcons]]
     name = 'linkedin'
-    url = 'https://www.linkedin.com/in/jimmy-lai-a65143138/'
+    url = 'https://www.linkedin.com/in/jimmylai-dev/'
 
   [params.fuseOpts]
     keys = ['title', 'summary', 'content']
