@@ -1,6 +1,6 @@
 ---
 title: "RSS Sentinel：在本機用 Ollama 做 RSS 研究 Agent"
-description: "用 Ollama 和 Python 做一個讀 RSS 寫報告的本機 Agent：模型決定呼叫哪個工具，Controller 決定能不能做。記錄提示注入測試、兩個模型的比較，以及把 Prompt 規則改成程式檢查的過程。"
+description: "想讓本機的 AI 先幫我讀一輪 RSS、挑出值得看的文章，結果大部分時間花在讓它不要亂來：提示注入測試、兩個本機模型的比較，以及把 Prompt 規則改成程式檢查。"
 date: "2026-12-13"
 tags:
   - ai-agent
@@ -18,7 +18,7 @@ tags:
 python agent.py "找出值得研究的本機 AI Agent 技術"
 ```
 
-我想藉這個專案弄清楚，模型會呼叫工具之後，哪些事可以交給模型判斷，哪些事要由程式擋住。
+我平常用 NetNewsWire 看 RSS，想試試讓本機的 AI 先幫我讀一輪，挑出值得研究的文章。實際做下來，大部分時間花在讓它不要亂來。
 
 ## 模型決定，Controller 執行
 
