@@ -12,7 +12,7 @@ tags:
 
 這個專案是從 ChatGPT 給我的一份小計畫開始的。它幫我排了一系列「Ollama 週末實驗室」，每週用本機模型做一個小 Agent，第一週的題目叫 RSS Sentinel：輸入一個研究主題，Agent 自己挑 RSS 來源、讀文章，寫一份繁體中文的研究報告。
 
-計畫裡有架構、範例程式和驗收測試，不過它自己也註明程式碼沒有實際跑過。我在 12 月 12 日到 13 日照著做完，過程中改了不少地方，成果放在 [GitHub](https://github.com/jimmylai-dev/rss-sentinel)。
+計畫裡有架構、範例程式和驗收測試，不過它自己也註明程式碼沒有實際跑過（[原始計畫](https://github.com/jimmylai-dev/rss-sentinel/blob/main/docs/week-01-plan.md)）。我在 12 月 12 日到 13 日照著做完，過程中改了不少地方，成果放在 [GitHub](https://github.com/jimmylai-dev/rss-sentinel)。
 
 ```bash
 python agent.py "找出值得研究的本機 AI Agent 技術"
