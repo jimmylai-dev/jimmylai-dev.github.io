@@ -81,13 +81,13 @@ OpenCode 送出約 4,500 tokens 的請求，用 CPU 要等 97 秒才看到第一
 | GPU 30 層 | 259 | 22.1 | 17.3 |
 | GPU 42 層 | 422 | 35.1 | 10.6 |
 
-速度取自 server 日誌，首字秒數取自 OpenCode 的紀錄。42 層全部交給 GPU 後，首字從 97 秒降到 10.6 秒，生成速度是 CPU 的 2.7 倍。
+速度取自 server log，首字秒數取自 OpenCode 的紀錄。42 層全部交給 GPU 後，首字從 97 秒降到 10.6 秒，生成速度是 CPU 的 2.7 倍。
 
 ![手動指定 42 層 GPU 之後的規劃器畫面](bigmoe-planner-gpu42.png)
 
 如圖，加了 `--gpu-layers 42` 之後，規劃器畫面幾乎沒變，一樣寫 CPU，一樣寫「The loaded model runs this plan」，只有右邊的速度從 15.8 變成 34.7 tok/s。
 
-但 server 的日誌寫著 `offloaded 42/42 layers to GPU`，42 層確實都交給 GPU 了，速度也對得上。所以我猜這個頁面顯示的是規劃器自己建議的方案，不一定會跟著手動指定的參數更新。至少這次畫面和 server 日誌對不上，我是以日誌為準。
+但 server 的 log寫著 `offloaded 42/42 layers to GPU`，42 層確實都交給 GPU 了，速度也對得上。所以我猜這個頁面顯示的是規劃器自己建議的方案，不一定會跟著手動指定的參數更新。至少這次畫面和 server log對不上，我是以 log 為準。
 
 規劃器兩次量到的 GPU 倍數也不一樣，一次 32 倍、一次 26 倍。我自己量到的 prefill 是 46 對 422 tok/s，大約 9 倍。
 
@@ -131,7 +131,7 @@ OPENCODE_CONFIG_CONTENT='{"permission":{"skill":"deny"}}' opencode --standalone
 這次得到的經驗：
 
 - 自動規劃不一定最好。規劃器自己量到 GPU 快很多還是選了 CPU，我手動改成 GPU 之後，首字從 97 秒變成 10.6 秒。工具給的預設值，值得自己再量一次。
-- 畫面顯示的不一定是實際狀態。規劃器頁面一直寫 CPU，實際上 42 層都在 GPU 上跑，要看 server 日誌才知道。
+- 畫面顯示的不一定是實際狀態。規劃器頁面一直寫 CPU，實際上 42 層都在 GPU 上跑，要看 server log才知道。
 - 本機模型慢的時候，先看送進去的東西有多大。第一句話就觸發壓縮，原因是 OpenCode 把 113 個 Skills 的說明一起塞進請求。
 - README 上的數字是作者的電腦量的。作者寫 16 GB Mac 跑 125B 有 14 tok/s，我這次連 35B 都要自己調過才順，125B 要等我自己測過才算數。
 
