@@ -87,7 +87,7 @@ OpenCode 送出約 4,500 tokens 的請求，用 CPU 要等 97 秒才看到第一
 
 如圖，加了 `--gpu-layers 42` 之後，規劃器畫面幾乎沒變，一樣寫 CPU，一樣寫「The loaded model runs this plan」，只有右邊的速度從 15.8 變成 34.7 tok/s。
 
-但 server 的 log寫著 `offloaded 42/42 layers to GPU`，42 層確實都交給 GPU 了，速度也對得上。所以我猜這個頁面顯示的是規劃器自己建議的方案，不一定會跟著手動指定的參數更新。至少這次畫面和 server log對不上，我是以 log 為準。
+但 server 的 log 寫著 `offloaded 42/42 layers to GPU`，42 層確實都交給 GPU 了，速度也對得上。所以我猜這個頁面顯示的是規劃器自己建議的方案，不一定會跟著手動指定的參數更新。至少這次畫面和 server log 對不上，我是以 log 為準。
 
 規劃器兩次量到的 GPU 倍數也不一樣，一次 32 倍、一次 26 倍。我自己量到的 prefill 是 46 對 422 tok/s，大約 9 倍。
 
