@@ -22,6 +22,8 @@ python agent.py "找出值得研究的本機 AI Agent 技術"
 
 ## 模型決定，Controller 執行
 
+![RSS Sentinel 流程圖](rss-sentinel-flow.png)
+
 整個專案只有三個工具：
 
 | 工具 | 功能 |
