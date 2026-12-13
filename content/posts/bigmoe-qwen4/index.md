@@ -45,15 +45,15 @@ README 上有作者在 16 GB Mac 跑 125B 模型、每秒產生 14 個 token 的
 
 我的電腦是 MacBook Pro M3 Pro、36 GB 記憶體，BigMoeOnEdge 用 v0.55.1，操作介面用 OpenCode v2.5.1 和 BigMoeOnEdge 自己的介面。
 
-先在 OpenCode 的設定檔裡加一個模型來源（provider），API 位址指向 `http://127.0.0.1:8765/v1`。接著開兩個終端機，一個跑 server，一個跑 OpenCode。
+先在 OpenCode 的設定檔裡加一個模型來源（provider），API 位址指向 `http://127.0.0.1:8765/v1`。接著開兩個 terminal，一個跑 server，一個跑 OpenCode。
 
 下面是我最後用的指令。`-c 32768` 是 context（模型一次能讀進多少 token），`--gpu-layers 42` 後面會講：
 
 ```bash
-# 第一個終端機
+# 第一個 terminal
 bmoe-server --autoload -c 32768 --gpu-layers 42
 
-# 第二個終端機
+# 第二個 terminal
 curl -sS http://127.0.0.1:8765/health
 opencode
 ```
