@@ -131,7 +131,7 @@ OPENCODE_CONFIG_CONTENT='{"permission":{"skill":"deny"}}' opencode --standalone
 這次得到的經驗：
 
 - 自動規劃不一定最好。規劃器自己量到 GPU 快很多還是選了 CPU，我手動改成 GPU 之後，首字從 97 秒變成 10.6 秒。工具給的預設值，值得自己再量一次。
-- 畫面顯示的不一定是實際狀態。規劃器頁面一直寫 CPU，實際上 42 層都在 GPU 上跑，要看 server log才知道。
+- 畫面顯示的不一定是實際狀態。規劃器頁面一直寫 CPU，實際上 42 層都在 GPU 上跑，要看 server log 才知道。
 - 本機模型慢的時候，先看送進去的東西有多大。第一句話就觸發壓縮，原因是 OpenCode 把 113 個 Skills 的說明一起塞進請求。
 - README 上的數字是作者的電腦量的。作者寫 16 GB Mac 跑 125B 有 14 tok/s，我這次連 35B 都要自己調過才順，125B 要等我自己測過才算數。
 
