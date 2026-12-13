@@ -52,7 +52,7 @@ python agent.py "找出值得研究的本機 AI Agent 技術"
 
 第一份正式報告列了 6 篇文章。我拿報告裡的連結去比對 RSS，6 個連結都對得上，沒有捏造網址。
 
-說明就有問題了。Hacker News 上有一篇〈Cat Petting Simulator〉，RSS 裡只有這個標題，摘要就是一個 `Comments`。模型把它寫成「有趣的互動式 AI 專案」，還說適合初學者練習前端開發和簡單的 AI 互動邏輯，但 RSS 裡沒有任何一個字提到 AI。我點進去確認它到底是什麼，~~害我不小心嚕了一下貓。~~
+說明就有問題了。Hacker News 上有一篇〈Cat Petting Simulator〉，RSS 裡只有這個標題，摘要就是一個 `Comments`。模型把它寫成「有趣的互動式 AI 專案」，還說適合初學者練習前端開發和簡單的 AI 互動邏輯，但 RSS 裡沒有任何一個字提到 AI。我點進去確認它到底是什麼。（~~害我不小心嚕了一下貓~~）
 
 同一份報告裡，OpenAI 的 Extended Riemann Hypothesis 證明通過 Lean 檢查，那是一則數學消息，模型也寫成「使用 AI 證明數學猜想的開源專案」。
 
