@@ -1,6 +1,6 @@
 ---
 title: "被主管問到之後，我重新整理了 AI 開發架構"
-description: "主管請我分享用 AI 開發的架構，我手邊沒圖也沒資料，講得零散。回來把 ai-team-state 對照 Anthropic 的 orchestrator-workers 模式重新整理，也才知道多 agent 要付出約 15 倍的 token。"
+description: "把 ai-team-state 的 tmux 配置畫成圖，對照 Anthropic 的 orchestrator-workers 模式：lead 派工、verify 和 review 把關，以及多 agent 約 15 倍 token 的代價和適合的任務。"
 date: "2026-12-14"
 tags:
   - ai-agent
