@@ -19,6 +19,16 @@ ShowPostNavLinks: false
 - GitHub：[jimmylai-dev](https://github.com/jimmylai-dev)
 - LinkedIn：[Jimmy Lai](https://www.linkedin.com/in/jimmylai-dev/)
 
+## 我做的 podcast
+
+「聽這回事」系列有三個節目，用 AI 協助查證、寫稿和配音，上架前我會自己聽一遍。
+
+- [駭客這回事](https://podcasts.apple.com/tw/podcast/id6853152012)：一集拆解一個真實案子
+- [健康這回事](https://podcasts.apple.com/tw/podcast/id6853152677)：查證網路上的健康和健身說法
+- [科技圈這回事](https://podcasts.apple.com/tw/podcast/id6853152784)：用白話講科技圈的熱門討論
+
+短影音在 [YouTube](https://www.youtube.com/@tingzhstw)、[Instagram](https://www.instagram.com/tingzhstw/) 和 [Facebook](https://www.facebook.com/tingzhstw)。
+
 ---
 
 I've been writing software for over ten years, mostly Java backend since 2017. At momo I work on transactions and payments for the third-party marketplace, mainly acquirer reporting, merchant reconciliation, and daily settlement.

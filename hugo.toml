@@ -66,6 +66,10 @@ capitalizeListTitles = false
     name = 'linkedin'
     url = 'https://www.linkedin.com/in/jimmylai-dev/'
 
+  [[params.socialIcons]]
+    name = 'youtube'
+    url = 'https://www.youtube.com/@tingzhstw'
+
   [params.fuseOpts]
     keys = ['title', 'summary', 'content']
 
